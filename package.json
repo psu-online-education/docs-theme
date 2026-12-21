@@ -9,6 +9,7 @@
     "@psu-online-education/compact-menu": "^1.4.2",
     "@psu-online-education/details": "^1.0.1",
     "@psu-online-education/footer": "^1.0.2",
+    "@psu-online-education/grid": "^1.2.4",
     "@psu-online-education/header": "^2.1.1",
     "@psu-online-education/heading": "^3.1.1",
     "@psu-online-education/layout-two-col": "^1.0.3",
