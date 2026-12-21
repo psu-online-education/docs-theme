@@ -1,0 +1,34 @@
+@use "sass:string";
+@use "../../../base/src/scss/mixins" as oe;
+
+.grid {
+  display: grid;
+  gap: oe.rem(2);
+  margin: 0;
+  padding: 0;
+
+  &--one-col {
+    grid-template-columns: auto;
+  }
+
+  &--two-col {
+    grid-template-columns: repeat(auto-fill, minmax(max(48%, min(24rem, 100%)), 1fr));
+  }
+
+  &--three-col {
+    grid-template-columns: repeat(auto-fill, minmax(string.unquote('max(30%, #{string.unquote('min(#{oe.rem(24)}, 100%)')})'), 1fr));
+  }
+  &--four-col {
+    grid-template-columns: repeat(auto-fill, minmax(max(22%, min(18rem, 100%)), 1fr));
+  }
+
+  &__item {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+
+    &::before {
+      display: none;
+    }
+  }
+}
